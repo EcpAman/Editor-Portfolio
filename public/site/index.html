@@ -1,0 +1,242 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<title>Abhinaw — Video Editor & Visual Storyteller</title>
+<meta name="description" content="Abhinaw — Video editor crafting frames that feel real. Cinematic edits, color grading, motion graphics, and short-form storytelling." />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;600;700;800;900&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+<!-- ============ LOADING SCREEN ============ -->
+<div class="loader" id="loader">
+  <div class="loader__panel loader__panel--top"></div>
+  <div class="loader__panel loader__panel--bottom"></div>
+  <div class="loader__content">
+    <div class="loader__brand">A · B H I N A W</div>
+    <div class="loader__role">VIDEO EDITOR</div>
+    <canvas class="loader__canvas" id="loader-canvas"></canvas>
+    <div class="loader__counter">
+      <div class="loader__counter-label">Loading</div>
+      <div class="loader__counter-num"><span id="loader-num">0</span></div>
+    </div>
+  </div>
+</div>
+
+<!-- ============ CUSTOM CURSOR ============ -->
+<div class="cursor-dot" id="cursor-dot"></div>
+<div class="cursor-ring" id="cursor-ring"></div>
+
+<!-- ============ NAV ============ -->
+<header class="nav">
+  <a href="#hero" class="nav__brand" data-magnet>ABHINAW<span>.</span></a>
+  <nav class="nav__links">
+    <a href="#about" data-cursor="link">About</a>
+    <a href="#services" data-cursor="link">Services</a>
+    <a href="#work" data-cursor="link">Work</a>
+    <a href="#contact" data-cursor="link">Contact</a>
+  </nav>
+</header>
+
+<main id="main" class="main">
+
+<!-- ============ HERO ============ -->
+<section class="hero" id="hero">
+  <canvas class="hero__canvas" id="hero-canvas"></canvas>
+  <div class="hero__content">
+    <div class="reveal hero__label">VIDEO EDITOR · VISUAL STORYTELLER</div>
+    <h1 class="hero__title">
+      <span class="reveal-line"><span>Frames</span></span>
+      <span class="reveal-line indent"><span>That Feel</span></span>
+      <span class="reveal-line glow"><span>Real.</span></span>
+    </h1>
+    <p class="reveal hero__bio">Abhinaw crafts edits that don't just look good — they move you.</p>
+    <div class="reveal hero__cta">
+      <a href="#work" class="btn" data-magnet data-cursor="link">See the Work</a>
+      <a href="#contact" class="btn" data-magnet data-cursor="link">Start a Project</a>
+    </div>
+  </div>
+  <div class="hero__scroll">SCROLL <span>↓</span></div>
+</section>
+
+<!-- ============ PHOTO ============ -->
+<section class="photo" id="photo">
+  <div class="photo__stage">
+    <canvas class="photo__canvas" id="photo-canvas"></canvas>
+  </div>
+  <aside class="photo__meta">
+    <div class="photo__name">
+      <span>A</span><span>B</span><span>H</span><span>I</span><span>N</span><span>A</span><span>W</span>
+    </div>
+    <div class="photo__sub">Video Editor</div>
+    <div class="photo__rule"><i></i></div>
+  </aside>
+</section>
+
+<!-- ============ ABOUT ============ -->
+<section class="about" id="about">
+  <div class="about__left">
+    <canvas class="about__canvas" id="about-canvas"></canvas>
+  </div>
+  <div class="about__right">
+    <div class="kicker">// TRANSMISSION · 001</div>
+    <h2 class="h2">About the Editor.</h2>
+    <p>Abhinaw is a video editor with a fixation on rhythm, light, and emotion. He treats every cut as a heartbeat — pacing scenes so they breathe, so they land, so they linger.</p>
+    <p>From short films to brand spots and viral verticals, his work is built on craft: clean structure, intentional color, and motion that means something.</p>
+
+    <div class="skills">
+      <div class="skill" data-value="96"><div class="skill__top"><span>Premiere Pro</span><span class="skill__pct">96%</span></div><div class="skill__bar"><i></i></div></div>
+      <div class="skill" data-value="90"><div class="skill__top"><span>After Effects</span><span class="skill__pct">90%</span></div><div class="skill__bar"><i></i></div></div>
+      <div class="skill" data-value="85"><div class="skill__top"><span>DaVinci Resolve</span><span class="skill__pct">85%</span></div><div class="skill__bar"><i></i></div></div>
+      <div class="skill" data-value="88"><div class="skill__top"><span>Motion Graphics</span><span class="skill__pct">88%</span></div><div class="skill__bar"><i></i></div></div>
+      <div class="skill" data-value="92"><div class="skill__top"><span>Color Grading</span><span class="skill__pct">92%</span></div><div class="skill__bar"><i></i></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ SERVICES ============ -->
+<section class="services" id="services">
+  <div class="services__head">
+    <div class="kicker">// CAPABILITIES</div>
+    <h2 class="h2">What I Do.</h2>
+  </div>
+  <div class="services__list">
+    <a class="srv" data-num="01" data-icon="play" data-cursor="card">
+      <span class="srv__watermark">01</span>
+      <span class="srv__num">01</span>
+      <span class="srv__title">Video Editing</span>
+      <span class="srv__desc">Story-first cuts, rhythm-tight pacing, and a polish that lands every frame.</span>
+      <canvas class="srv__canvas"></canvas>
+      <span class="srv__arrow">→</span>
+    </a>
+    <a class="srv" data-num="02" data-icon="color" data-cursor="card">
+      <span class="srv__watermark">02</span>
+      <span class="srv__num">02</span>
+      <span class="srv__title">Color Grading</span>
+      <span class="srv__desc">Cinematic looks, mood architecture, and skin tones tuned for emotion.</span>
+      <canvas class="srv__canvas"></canvas>
+      <span class="srv__arrow">→</span>
+    </a>
+    <a class="srv" data-num="03" data-icon="bolt" data-cursor="card">
+      <span class="srv__watermark">03</span>
+      <span class="srv__num">03</span>
+      <span class="srv__title">Motion Graphics</span>
+      <span class="srv__desc">Lower thirds, kinetic type, transitions and 2D animation that pop.</span>
+      <canvas class="srv__canvas"></canvas>
+      <span class="srv__arrow">→</span>
+    </a>
+    <a class="srv" data-num="04" data-icon="phone" data-cursor="card">
+      <span class="srv__watermark">04</span>
+      <span class="srv__num">04</span>
+      <span class="srv__title">Reels & Shorts</span>
+      <span class="srv__desc">Vertical edits engineered for retention and the algorithm.</span>
+      <canvas class="srv__canvas"></canvas>
+      <span class="srv__arrow">→</span>
+    </a>
+  </div>
+</section>
+
+<!-- ============ WORK ============ -->
+<section class="work" id="work">
+  <div class="work__head">
+    <div class="kicker">// MISSION ARCHIVE</div>
+    <h2 class="h2">Selected Work.</h2>
+  </div>
+  <div class="work__grid" id="work-grid">
+    <!-- injected by JS -->
+  </div>
+</section>
+
+<!-- ============ STATS ============ -->
+<section class="stats" id="stats">
+  <div class="stat" data-target="150" data-suffix="+">
+    <canvas class="stat__canvas"></canvas>
+    <div class="stat__num"><span>0</span><i>+</i></div>
+    <div class="stat__label">Projects Delivered</div>
+  </div>
+  <div class="stat" data-target="3" data-suffix="+">
+    <canvas class="stat__canvas"></canvas>
+    <div class="stat__num"><span>0</span><i>+</i></div>
+    <div class="stat__label">Years Experience</div>
+  </div>
+  <div class="stat" data-target="50" data-suffix="+">
+    <canvas class="stat__canvas"></canvas>
+    <div class="stat__num"><span>0</span><i>+</i></div>
+    <div class="stat__label">Happy Clients</div>
+  </div>
+  <div class="stat" data-target="1" data-suffix="M+">
+    <canvas class="stat__canvas"></canvas>
+    <div class="stat__num"><span>0</span><i>M+</i></div>
+    <div class="stat__label">Views Generated</div>
+  </div>
+</section>
+
+<!-- ============ CONTACT ============ -->
+<section class="contact" id="contact">
+  <h2 class="contact__title">
+    <span class="reveal-line"><span>Let's make something.</span></span>
+    <span class="reveal-line indent italic"><span>Extraordinary.</span></span>
+  </h2>
+
+  <form class="form" id="contact-form" autocomplete="off">
+    <div class="field">
+      <input id="f-name" type="text" required placeholder=" " />
+      <label for="f-name">Your name</label>
+      <i></i>
+    </div>
+    <div class="field">
+      <input id="f-email" type="email" required placeholder=" " />
+      <label for="f-email">Email</label>
+      <i></i>
+    </div>
+    <div class="field">
+      <textarea id="f-msg" rows="4" required placeholder=" "></textarea>
+      <label for="f-msg">Tell me about the project</label>
+      <i></i>
+    </div>
+    <button class="form__submit" type="submit" data-cursor="link">
+      <canvas class="form__particles" id="form-particles"></canvas>
+      <span id="submit-text">Send →</span>
+    </button>
+  </form>
+
+  <div class="socials">
+    <a href="#" data-cursor="link"><span>Instagram</span><i>→</i></a>
+    <a href="#" data-cursor="link"><span>YouTube</span><i>→</i></a>
+    <a href="#" data-cursor="link"><span>LinkedIn</span><i>→</i></a>
+    <a href="#" data-cursor="link"><span>WhatsApp</span><i>→</i></a>
+  </div>
+</section>
+
+<footer class="footer">
+  <span>© 2025 Abhinaw · Video Editor</span>
+  <span>Built with obsession.</span>
+</footer>
+
+</main>
+
+<!-- ============ LIGHTBOX ============ -->
+<div class="lightbox" id="lightbox">
+  <button class="lightbox__close" id="lightbox-close" aria-label="Close">×</button>
+  <div class="lightbox__inner">
+    <canvas id="lightbox-canvas"></canvas>
+    <button class="lightbox__play" aria-label="Play">▶</button>
+    <div class="lightbox__title" id="lightbox-title"></div>
+  </div>
+</div>
+
+<!-- ============ SCRIPTS ============ -->
+<script src="https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/@studio-freight/lenis@1.0.42/dist/lenis.min.js"></script>
+<script src="js/loader.js"></script>
+<script src="js/cursor.js"></script>
+<script src="js/animations.js"></script>
+<script src="js/three-hero.js"></script>
+<script src="js/three-about.js"></script>
+
+</body>
+</html>
